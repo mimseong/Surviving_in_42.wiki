@@ -4,6 +4,16 @@
 
 팀 **생존자들**의 **42에서 살아남기** 게임의 위키 페이지입니다!
 
+### Notion
+
+[생존자들 노션](https://www.notion.so/Program-42-804b4a7920074480b50e8ee0d5a1fa8b)
+
+협업 툴로는 노션을 사용했습니다.
+
+작업한 내용과 기획서 모두 노션에 작성되어 있습니다.
+
+협업은
+
 ### 작업일지
 
-[작업일지](https://github.com/mimseong/Program-42/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
+[생존자들 작업일지](https://github.com/mimseong/Program-42/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
