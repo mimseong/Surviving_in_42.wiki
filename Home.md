@@ -14,8 +14,12 @@
 
 ### UML
 
-[UML 링크](https://github.com/mimseong/Surviving_in_42/wiki/UML)
+[생존자들 UML 링크](https://github.com/mimseong/Surviving_in_42/wiki/UML)
 
 ### 작업일지
 
 [생존자들 작업일지](https://github.com/mimseong/Program-42/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
+
+### 코딩 컨벤션
+
+[생존자들 코딩 컨벤션](https://github.com/mimseong/Surviving_in_42/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
