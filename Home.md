@@ -12,6 +12,10 @@
 
 작업한 내용과 기획서 모두 노션에 작성되어 있습니다.
 
+### UML
+
+[UML 링크](https://github.com/mimseong/Surviving_in_42/wiki/UML)
+
 ### 작업일지
 
 [생존자들 작업일지](https://github.com/mimseong/Program-42/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
