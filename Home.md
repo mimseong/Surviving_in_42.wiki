@@ -4,13 +4,9 @@
 
 팀 **생존자들**의 **42에서 살아남기** 게임의 위키 페이지입니다!
 
-### Notion
+### 기획서
 
-[생존자들 노션](https://www.notion.so/Program-42-804b4a7920074480b50e8ee0d5a1fa8b)
-
-협업 툴로는 노션을 사용했습니다.
-
-작업한 내용과 기획서 모두 노션에 작성되어 있습니다.
+[생존자들 기획서](https://github.com/mimseong/Surviving_in_42/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ### UML
 
@@ -23,3 +19,11 @@
 ### 코딩 컨벤션
 
 [생존자들 코딩 컨벤션](https://github.com/mimseong/Surviving_in_42/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+### Notion
+
+[생존자들 노션](https://www.notion.so/Program-42-804b4a7920074480b50e8ee0d5a1fa8b)
+
+협업 툴로는 노션을 사용했습니다.
+
+작업한 내용과 기획서 모두 노션에 작성되어 있습니다.
