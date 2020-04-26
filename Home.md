@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/50068946/79861174-f0a56080-840e-11ea-9d92-9bdde763e37e.png)
+![image](https://user-images.githubusercontent.com/50068946/80309529-980c0400-8810-11ea-9526-4791c6ae8fb3.png)
 
 반갑습니다😊
 
