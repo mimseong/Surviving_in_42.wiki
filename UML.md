@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/50068946/80329549-ae9c7480-887d-11ea-8f77-eabb4afcd8af.png)
+
 생존자들 팀에서 작성한 **UML**입니다.
 
 클래스 다이어그램, ppt를 사용해서 게임의 구조를 잡았습니다.
