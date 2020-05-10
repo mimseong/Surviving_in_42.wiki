@@ -1,16 +1,16 @@
-### 기획서
+### 🏝 기획서
 
 [생존자들 기획서](https://github.com/mimseong/Surviving_in_42/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-### UML
+### 🏝 UML
 
 [생존자들 UML 링크](https://github.com/mimseong/Surviving_in_42/wiki/UML)
 
-### 작업일지
+### 🏝 작업일지
 
 [생존자들 작업일지](https://github.com/mimseong/Program-42/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
 
-### 코딩 컨벤션
+### 🏝 코딩 컨벤션
 
 [생존자들 코딩 컨벤션](https://docs.google.com/document/d/1wOPEHNQg40Mee_YYIJX2GhO8Ikyq-rM78nN5cI5s38A/edit)
 
