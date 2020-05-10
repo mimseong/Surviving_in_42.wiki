@@ -18,7 +18,7 @@
 
 ### 코딩 컨벤션
 
-[생존자들 코딩 컨벤션](https://github.com/mimseong/Surviving_in_42/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+[생존자들 코딩 컨벤션](https://docs.google.com/document/d/1wOPEHNQg40Mee_YYIJX2GhO8Ikyq-rM78nN5cI5s38A/edit)
 
 ### Notion
 
