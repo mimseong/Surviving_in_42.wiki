@@ -8,5 +8,5 @@
 [클래스 다이어그램](https://app.diagrams.net/#G1WIer5r4E3EVV3adVI5uydxDPPEilIa5A)
 
 ### 게임 UI는 어떻게 구현할 것인가?
-[UI 배치도](https://docs.google.com/document/d/1wOPEHNQg40Mee_YYIJX2GhO8Ikyq-rM78nN5cI5s38A/edit)
+[UI 배치도](https://docs.google.com/presentation/d/1epyuqxSpN9nMD59tsBBUu6QHvecIM_9vFH2sivAebeM/edit#slide=id.g7799ea1a79_1_17)
 
