@@ -44,3 +44,5 @@ case 4:
 ### 평가자
 
 랜덤으로 결정, 평가방식은 동일 (크리스틴, 폴라베어, 도비 등등)
+
+![image](https://user-images.githubusercontent.com/50068946/80308489-5a0be180-880a-11ea-9752-ce2da2210819.png)
