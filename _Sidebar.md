@@ -14,6 +14,6 @@
 
 [생존자들 코딩 컨벤션](https://docs.google.com/document/d/1wOPEHNQg40Mee_YYIJX2GhO8Ikyq-rM78nN5cI5s38A/edit)
 
-### Notion
+### 🏝 Notion
 
 [생존자들 노션](https://www.notion.so/Program-42-804b4a7920074480b50e8ee0d5a1fa8b)
