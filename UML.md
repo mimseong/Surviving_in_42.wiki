@@ -5,8 +5,8 @@
 클래스 다이어그램, ppt를 사용해서 게임의 구조를 잡았습니다.
 
 ### 코드를 어떻게 짤 것인가? 
-[클래스 다이어그램](https://github.com/mimseong/Surviving_in_42/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+[클래스 다이어그램](https://app.diagrams.net/#G1WIer5r4E3EVV3adVI5uydxDPPEilIa5A)
 
 ### 게임 UI는 어떻게 구현할 것인가?
-[UI 배치도](https://github.com/mimseong/Surviving_in_42/wiki/UI-%EB%B0%B0%EC%B9%98%EB%8F%84)
+[UI 배치도](https://docs.google.com/document/d/1wOPEHNQg40Mee_YYIJX2GhO8Ikyq-rM78nN5cI5s38A/edit)
 
