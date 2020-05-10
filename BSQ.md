@@ -9,3 +9,5 @@
 친밀도 : 동료의 코딩 점수
 
 RUSH와 평가 방식은 동일하다
+
+![image](https://user-images.githubusercontent.com/50068946/80308570-b53dd400-880a-11ea-82d8-a85405b829ed.png)
