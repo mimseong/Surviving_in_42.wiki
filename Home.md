@@ -51,13 +51,15 @@
 
 프로젝트 시작 전 코드 리뷰를 하고 기획할 내용이 있을 시 회의합니다.
 
-작업 도중 추가해야 할 것이 있을 시 잠시 회의를 하고 노션에 기록해둡니다.
+작업 도중 추가해야 할 것이 있을 시 잠시 회의를 하고 [노션](https://www.notion.so/Program-42-804b4a7920074480b50e8ee0d5a1fa8b)에 기록해둡니다.
 
-도중에 누군가 pr 요청을 하면 다른 팀원 둘이 코드를 보며 확인합니다.
+도중에 누군가 [pr](https://github.com/mimseong/Surviving_in_42/pulls) 요청을 하면 다른 팀원이 코드 리뷰를 합니다.
+
+만약 버그가 있을 시 [이슈](https://github.com/mimseong/Surviving_in_42/issues)를 올립니다.
 
 작업이 끝나면 오늘 한 일을 기록해두고 내일 할 일을 정리합니다.
 
-마지막으로 작업 한 내용을 project board에 반영합니다.
+마지막으로 작업 한 내용을 [project board](https://github.com/mimseong/Surviving_in_42/projects)에 반영합니다.
 
 #### 왜 pair-programming 방식으로 코딩했나요? 🤔
 
@@ -75,9 +77,9 @@
 
 [생존자들 기획서](https://github.com/mimseong/Surviving_in_42/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-### UML
+## UML
 
-[생존자들 UML 링크](https://github.com/mimseong/Surviving_in_42/wiki/UML)
+[생존자들 UML](https://github.com/mimseong/Surviving_in_42/wiki/UML)
 
 ## 작업일지
 
