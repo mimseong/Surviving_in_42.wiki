@@ -16,20 +16,20 @@
 
 ## 팀 소개
 
-#### 🏝 박성민 seongpar (git : mimseong)
+#### 🏝 박성민 seongpar (git : [mimseong](https://github.com/mimseong))
 
 - 팀장
 - 일정관리 담당
 - 그래픽과 게임 리소스를 맡았습니다
 - (특이사항) Unity로 코딩한 경험이 있으나 단 한 줄도 짜지 않고 그림만 그림 🤪
 
-#### 🏝 윤수진 sooyoon (git : blingblin-g)
+#### 🏝 윤수진 sooyoon (git : [blingblin-g](https://github.com/blingblin-g))
 
 - 프로그래머
 - 채욱님과 pair programming으로 코딩
 - (특이사항) 42서울에서 처음 코딩한 비전공자 이지만 코드를 가장 많이 짬 🤩
 
-#### 🏝 임채욱 chlim (git : rockpell)
+#### 🏝 임채욱 chlim (git : [rockpell](https://github.com/rockpell))
 
 - 프로그래머
 - 수진님과 pair programming으로 코딩
