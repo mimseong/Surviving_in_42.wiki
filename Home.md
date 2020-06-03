@@ -69,7 +69,7 @@
 3. unity를 처음 접해본 sooyoon님이 더 빨리 익숙해질 수 있다
 4. 재밌다!
 
-실제로 sooyoon님은 C++이 처음이었지만 pair-programming 방식으로 코딩하면서 unity 마스터가 되었습니다.
+실제로 sooyoon님은 C#이 처음이었지만 pair-programming 방식으로 코딩하면서 unity 마스터가 되었습니다.
 
 지금은 혼자서도 뚝딱뚝딱  잘 개발하십니다 (WOW)
 
