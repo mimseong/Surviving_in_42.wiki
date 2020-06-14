@@ -92,3 +92,7 @@
 ## Notion
 
 [생존자들 노션](https://www.notion.so/Program-42-804b4a7920074480b50e8ee0d5a1fa8b)
+
+## 홍보영상
+
+[보러 가기](https://www.youtube.com/watch?v=VNn2Vf4ug6A&feature=youtu.be)
