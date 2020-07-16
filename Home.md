@@ -27,7 +27,7 @@
 
 - 프로그래머
 - 채욱님과 pair programming으로 코딩
-- (특이사항) 42서울에서 처음 코딩한 비전공자 이지만 코드를 가장 많이 짬 🤩
+- (특이사항) 42서울에서 처음 코딩을 시작했지만 코드를 가장 많이 짬 🤩
 
 #### 🏝 임채욱 chlim (git : [rockpell](https://github.com/rockpell))
 
